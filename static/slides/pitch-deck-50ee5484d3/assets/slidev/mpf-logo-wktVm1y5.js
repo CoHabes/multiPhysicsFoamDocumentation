@@ -1,0 +1,1 @@
+import"./useNav-KpnR1w7M.js";import"./context--uuggfYF.js";import"../syncState-CTfmgC6M.js";import"../index-B32AlK9D.js";import"../useDrawings-BEZfDooG.js";var e=`/slides/pitch-deck-50ee5484d3/assets/mpf-logo-CsEuyPX1.png`;export{e as t};
